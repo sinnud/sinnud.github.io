@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>New Mac OS Configurations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 10px;
+        }
+        pre {
+            background-color: #f5f5f5;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 12px;
+            overflow-x: auto;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #4CAF50;
+            text-decoration: none;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="../index.html" class="back-link">← Back to Home</a>
+        <h1>New Mac OS Configurations</h1>
+        <p>December 11, 2026.</p>
+        <ol>
+            <li>Download Google Chrome and install.</li>
+            <li>
+                From Terminal, Git reported that developer tools were missing:
+                <pre>xcode-select: note: No developer tools were found, requesting install.
+If developer tools are located at a non-default location on disk, use `sudo xcode-select --switch path/to/Xcode.app` to specify the Xcode that you wish to use for command line developer tools, and cancel the installation dialog.
+See `man xcode-select` for more details.</pre>
+                Install the minimal set of command-line developer tools:
+                <pre>xcode-select --install</pre>
+            </li>
+            <li>Download VS Code and install.</li>
+            <li>
+                Clone this repository:
+                <pre>git clone https://github.com/sinnud/sinnud.github.io.git</pre>
+                Use VS Code to update this repository.
+            </li>
+            <li>
+                Gmail has its own theme setting, independent of macOS Dark Mode and Chrome's appearance. You can enable it directly in Gmail.
+                <h3>Change Gmail theme</h3>
+                <ol>
+                    <li>Open <a href="https://mail.google.com/">Gmail</a>.</li>
+                    <li>Click the <strong>Settings gear icon</strong> in the upper-right corner.</li>
+                    <li>Under <strong>Theme</strong>, click <strong>View all</strong>.</li>
+                    <li>Look for a dark theme (usually a dark gray or black background).</li>
+                    <li>Select it and click <strong>Save</strong> if prompted.</li>
+                </ol>
+            </li>
+            <li>
+                Configure the mouse wheel to use Windows scrolling behavior.
+                <ol>
+                    <li>Open <strong>System Settings</strong>.</li>
+                    <li>Go to <strong>Mouse</strong> and find the <strong>Natural scrolling</strong> switch.</li>
+                    <li>Turn <strong>Natural scrolling</strong> off to make content move in the Windows-style direction.</li>
+                    <li>If the mouse is from a third-party manufacturer, open its Mac software (for example, Logitech Options+) as well, in case it overrides macOS scrolling settings.</li>
+                </ol>
+            </li>
+            <li>
+                Confirmed in Microsoft account services that Office could be installed. Installed Word, Excel, Microsoft 365 Copilot, and Microsoft AutoUpdate; they opened and worked without issues.
+            </li>
+        </ol>
+    </div>
+</body>
+</html>
